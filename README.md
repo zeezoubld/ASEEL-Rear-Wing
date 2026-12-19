@@ -60,7 +60,7 @@ The assembly integrates the rear wing airfoil package (`Rear_WIng_V1_2024`) onto
 | Rear Wing Bounding Box (X / Y / Z) | `[-1990.00, -1346.17]` / `[-405.44, +405.44]` / `[546.17, 1006.49] mm` | `swan_neck_verification.json` |
 | Rear Wing Maximum Height (`H_max`) | `1080.00 mm` | FSG T 8.2.1 (`< 1100 mm`, `20.0 mm` margin) |
 | Swan-Neck Truss Max Height (`H`) | `1067.5 mm` (`Z = 994.0 mm`) | `32.5 mm` below `1100 mm` limit |
-| Mounting System Lateral Span | `|Y| ≤ 202 mm` (trusses at `Y = ±193.75 mm`) | Strictly inboard of FSG T 8.2.2 (`700 mm`) |
+| Mounting System Lateral Span | `Y ∈ [-202, +202] mm` (trusses at `Y = ±193.75 mm`) | Strictly inboard of FSG T 8.2.2 (`700 mm`) |
 | Total Mounting System Mass | `2.709 kg` (`2.461 kg` custom + `0.248 kg` hardware) | Excludes `12× M5` airfoil fasteners & wing mass |
 | Rear Wing Airfoil Profiles / Chords / AoAs | `[TBD — Not documented in provided files]` | See `Rear_WIng_V1_2024.SLDPRT` |
 | Rear Wing Composite Layup & Wing Mass | `[TBD — Placeholder]` | Pending manufacturing specification |

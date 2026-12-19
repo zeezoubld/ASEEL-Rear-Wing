@@ -59,7 +59,7 @@ Inspired directly by classic Formula Student top-mounted skeletal aluminum swan-
 | **Under-Wing Suction Flow** | Clear under airfoil; vertical pylons outboard | **100% clean underside** (true swan-neck top mount) |
 | **Airfoil Attachment** | Bolts to endplates (zero airfoil holes) | Bolts to airfoil upper surface via 6× L-feet (requires potted inserts/ribs in airfoil top skin) |
 | **FSG T 8.2.1 Height (`< 1100 mm`)** | `1080.0 mm` (`20 mm` margin) | **`1080.0 mm`** (`20 mm` margin; truss top `1067.5 mm`) |
-| **FSG T 8.2.2 Width (`< 700 mm`)** | Mounts `|Y| ≤ 266 mm` | **Mounts `|Y| ≤ 202 mm`** (even narrower inboard margin!) |
+| **FSG T 8.2.2 Width (`< 700 mm`)** | Mounts `Y ∈ [-266, +266] mm` | **Mounts `Y ∈ [-202, +202] mm`** (even narrower inboard margin!) |
 | **SolidWorks Interference Check** | `0` structural/chassis interferences | **`0` chassis / bodywork / rear wing interferences** *(note: `SN_04` bottom end uses standard M6 spherical Heim joint + `2 mm` misalignment spacers for its `14°` lateral angle)* |
 
 ---
