@@ -1,0 +1,32 @@
+# SolidWorks temporary, lock, and journal files
+~$*.SLD*
+~$*.sld*
+*.SLD*.tmp
+*.sld*.tmp
+swxJRNL.swj
+swxJRNL.BAK
+
+# Backup, autosave, and temporary files
+*.bak
+*.BAK
+*.tmp
+*.temp
+*.autosave
+*~
+
+# Simulation solver temporary files
+*.err
+*.log
+*.rst
+*.esav
+*.full
+*.mntr
+*.stat
+*.lock
+
+# OS metadata files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+._*

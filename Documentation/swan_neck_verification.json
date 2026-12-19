@@ -1,0 +1,89 @@
+{
+  "assembly_sldasm": "C:\\Users\\PC\\.gemini\\antigravity\\scratch\\ASEEL_Rear_Wing_Integration\\variant_swan_neck\\assembly\\ASEEL_FSAE_Rear_Wing_SwanNeck_Assembly.SLDASM",
+  "assembly_step": "C:\\Users\\PC\\.gemini\\antigravity\\scratch\\ASEEL_Rear_Wing_Integration\\variant_swan_neck\\assembly\\ASEEL_FSAE_Rear_Wing_SwanNeck_Assembly.STEP",
+  "assembly_parasolid": "C:\\Users\\PC\\.gemini\\antigravity\\scratch\\ASEEL_Rear_Wing_Integration\\variant_swan_neck\\assembly\\ASEEL_FSAE_Rear_Wing_SwanNeck_Assembly.x_t",
+  "assembly_box_mm": [
+    -1990.0,
+    -550.003,
+    109.881,
+    942.636,
+    550.006,
+    1316.0
+  ],
+  "rear_wing_box_mm": [
+    -1990.0,
+    -405.443,
+    546.168,
+    -1346.173,
+    405.443,
+    1006.49
+  ],
+  "ground_plane_z_mm": -73.51,
+  "rear_wing_max_height_above_ground_mm": 1080.0,
+  "interferences": [
+    {
+      "idx": 0,
+      "volume_mm3": 32.4927,
+      "components": [
+        "SN_04_Rear_Diag_VStrut-1",
+        "SN_06_Interm_Clevis-3"
+      ]
+    },
+    {
+      "idx": 1,
+      "volume_mm3": 32.4927,
+      "components": [
+        "SN_04_Rear_Diag_VStrut-2",
+        "SN_06_Interm_Clevis-4"
+      ]
+    },
+    {
+      "idx": 2,
+      "volume_mm3": 1.3691,
+      "components": [
+        "SN_04_Rear_Diag_VStrut-2",
+        "RW_HW_Nut_M6_Nyloc-13"
+      ]
+    },
+    {
+      "idx": 3,
+      "volume_mm3": 1.3691,
+      "components": [
+        "SN_04_Rear_Diag_VStrut-1",
+        "RW_HW_Nut_M6_Nyloc-4"
+      ]
+    },
+    {
+      "idx": 4,
+      "volume_mm3": 0.8388,
+      "components": [
+        "SN_01_SwanNeck_Truss_Pylon-2",
+        "RW_05_MHB_Tube_Clamp-2"
+      ]
+    },
+    {
+      "idx": 5,
+      "volume_mm3": 0.8388,
+      "components": [
+        "SN_01_SwanNeck_Truss_Pylon-1",
+        "RW_05_MHB_Tube_Clamp-1"
+      ]
+    },
+    {
+      "idx": 6,
+      "volume_mm3": 0.3273,
+      "components": [
+        "SN_01_SwanNeck_Truss_Pylon-1",
+        "SN_05_Upper_CrossTie-1"
+      ]
+    },
+    {
+      "idx": 7,
+      "volume_mm3": 0.3273,
+      "components": [
+        "SN_01_SwanNeck_Truss_Pylon-2",
+        "SN_05_Upper_CrossTie-1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "computed_geometry": {
+    "Y_PYLON": 193.754,
+    "P_MHB": [
+      -1158.625878797038,
+      198.0,
+      825.902977179991
+    ],
+    "U_MHB": [
+      0.5433975567724239,
+      -0.1221269490239497,
+      0.8305444621547132
+    ],
+    "U_CLAMP_RAD": [
+      -0.8381353798751752,
+      -0.1348080883808703,
+      0.5285412607437486
+    ],
+    "P_CLAMP_PIN": [
+      -1185.027143263106,
+      193.75354521600258,
+      842.5520268934191
+    ],
+    "P_FD_TOP": [
+      -1355.0,
+      200.254,
+      795.0
+    ],
+    "P_FD_BOT": [
+      -1470.0,
+      193.754,
+      386.0
+    ],
+    "L_FD_mm": 424.91,
+    "P_RV_TOP": [
+      -1355.0,
+      186.254,
+      795.0
+    ],
+    "P_RV_BOT": [
+      -1770.0,
+      45.0,
+      382.0
+    ],
+    "L_RV_mm": 602.285,
+    "X_CT": -1322.0,
+    "Z_CT": 804.0,
+    "L_CT_mm": 382.51,
+    "AIRFOIL_MOUNTS": [
+      [
+        "MP_Front",
+        -1500.0,
+        836.0,
+        811.85,
+        3.89
+      ],
+      [
+        "MP_Rear",
+        -1655.0,
+        850.0,
+        824.25,
+        -8.92
+      ],
+      [
+        "Flap_Top",
+        -1795.0,
+        926.0,
+        898.0,
+        -35.21
+      ]
+    ]
+  },
+  "parts": {
+    "SN_01_SwanNeck_Truss_Pylon": {
+      "name": "SN_01_SwanNeck_Truss_Pylon",
+      "material": "6061-T6 (SS)",
+      "solid_bodies": 1,
+      "box_mm": [
+        -324.0,
+        -20.0,
+        -2.5,
+        317.973,
+        194.0,
+        2.5
+      ],
+      "extents_mm": [
+        641.97,
+        214.0,
+        5.0
+      ],
+      "volume_cm3": 224.81,
+      "mass_g": 607.0,
+      "save_res": [
+        0,
+        0,
+        0
+      ],
+      "sldprt": "C:\\Users\\PC\\.gemini\\antigravity\\scratch\\ASEEL_Rear_Wing_Integration\\variant_swan_neck\\parts\\SN_01_SwanNeck_Truss_Pylon.SLDPRT",
+      "step": "C:\\Users\\PC\\.gemini\\antigravity\\scratch\\ASEEL_Rear_Wing_Integration\\variant_swan_neck\\exports\\parts_step\\SN_01_SwanNeck_Truss_Pylon.STEP"
+    },
+    "SN_02_LBracket_MP_Front": {
+      "name": "SN_02_LBracket_MP_Front",
+      "material": "6061-T6 (SS)",
+      "solid_bodies": 1,
+      "box_mm": [
+        0.0,
+        0.5,
+        -14.0,
+        30.0,
+        34.09,
+        14.0
+      ],
+      "extents_mm": [
+        30.0,
+        33.59,
+        28.0
+      ],
+      "volume_cm3": 6.36,
+      "mass_g": 17.2,
+      "save_res": [
+        0,
+        0,
+        0
+      ],
+      "sldprt": "C:\\Users\\PC\\.gemini\\antigravity\\scratch\\ASEEL_Rear_Wing_Integration\\variant_swan_neck\\parts\\SN_02_LBracket_MP_Front.SLDPRT",
+      "step": "C:\\Users\\PC\\.gemini\\antigravity\\scratch\\ASEEL_Rear_Wing_Integration\\variant_swan_neck\\exports\\parts_step\\SN_02_LBracket_MP_Front.STEP"
+    },
+    "SN_02_LBracket_MP_Rear": {
+      "name": "SN_02_LBracket_MP_Rear",
+      "material": "6061-T6 (SS)",
+      "solid_bodies": 1,
+      "box_mm": [
+        0.0,
+        0.5,
+        -14.0,
+        30.0,
+        35.44,
+        14.0
+      ],
+      "extents_mm": [
+        30.0,
+        34.94,
+        28.0
+      ],
+      "volume_cm3": 6.51,
+      "mass_g": 17.6,
+      "save_res": [
+        0,
+        0,
+        0
+      ],
+      "sldprt": "C:\\Users\\PC\\.gemini\\antigravity\\scratch\\ASEEL_Rear_Wing_Integration\\variant_swan_neck\\parts\\SN_02_LBracket_MP_Rear.SLDPRT",
+      "step": "C:\\Users\\PC\\.gemini\\antigravity\\scratch\\ASEEL_Rear_Wing_Integration\\variant_swan_neck\\exports\\parts_step\\SN_02_LBracket_MP_Rear.STEP"
+    },
+    "SN_02_LBracket_Flap_Top": {
+      "name": "SN_02_LBracket_Flap_Top",
+      "material": "6061-T6 (SS)",
+      "solid_bodies": 1,
+      "box_mm": [
+        0.0,
+        0.5,
+        -14.0,
+        30.0,
+        32.88,
+        14.0
+      ],
+      "extents_mm": [
+        30.0,
+        32.38,
+        28.0
+      ],
+      "volume_cm3": 6.23,
+      "mass_g": 16.8,
+      "save_res": [
+        0,
+        0,
+        0
+      ],
+      "sldprt": "C:\\Users\\PC\\.gemini\\antigravity\\scratch\\ASEEL_Rear_Wing_Integration\\variant_swan_neck\\parts\\SN_02_LBracket_Flap_Top.SLDPRT",
+      "step": "C:\\Users\\PC\\.gemini\\antigravity\\scratch\\ASEEL_Rear_Wing_Integration\\variant_swan_neck\\exports\\parts_step\\SN_02_LBracket_Flap_Top.STEP"
+    },
+    "SN_03_Front_Down_Strut": {
+      "name": "SN_03_Front_Down_Strut",
+      "material": "6061-T6 (SS)",
+      "solid_bodies": 1,
+      "box_mm": [
+        -8.0,
+        -8.0,
+        -8.0,
+        8.0,
+        8.0,
+        432.91
+      ],
+      "extents_mm": [
+        16.0,
+        16.0,
+        440.91
+      ],
+      "volume_cm3": 38.24,
+      "mass_g": 103.2,
+      "save_res": [
+        0,
+        0,
+        0
+      ],
+      "sldprt": "C:\\Users\\PC\\.gemini\\antigravity\\scratch\\ASEEL_Rear_Wing_Integration\\variant_swan_neck\\parts\\SN_03_Front_Down_Strut.SLDPRT",
+      "step": "C:\\Users\\PC\\.gemini\\antigravity\\scratch\\ASEEL_Rear_Wing_Integration\\variant_swan_neck\\exports\\parts_step\\SN_03_Front_Down_Strut.STEP"
+    },
+    "SN_04_Rear_Diag_VStrut": {
+      "name": "SN_04_Rear_Diag_VStrut",
+      "material": "6061-T6 (SS)",
+      "solid_bodies": 1,
+      "box_mm": [
+        -9.0,
+        -9.0,
+        -9.0,
+        9.0,
+        9.0,
+        611.285
+      ],
+      "extents_mm": [
+        18.0,
+        18.0,
+        620.28
+      ],
+      "volume_cm3": 62.01,
+      "mass_g": 167.4,
+      "save_res": [
+        0,
+        0,
+        0
+      ],
+      "sldprt": "C:\\Users\\PC\\.gemini\\antigravity\\scratch\\ASEEL_Rear_Wing_Integration\\variant_swan_neck\\parts\\SN_04_Rear_Diag_VStrut.SLDPRT",
+      "step": "C:\\Users\\PC\\.gemini\\antigravity\\scratch\\ASEEL_Rear_Wing_Integration\\variant_swan_neck\\exports\\parts_step\\SN_04_Rear_Diag_VStrut.STEP"
+    },
+    "SN_05_Upper_CrossTie": {
+      "name": "SN_05_Upper_CrossTie",
+      "material": "6061-T6 (SS)",
+      "solid_bodies": 1,
+      "box_mm": [
+        -11.0,
+        -11.0,
+        -191.255,
+        11.0,
+        11.0,
+        191.255
+      ],
+      "extents_mm": [
+        22.0,
+        22.0,
+        382.51
+      ],
+      "volume_cm3": 42.31,
+      "mass_g": 114.2,
+      "save_res": [
+        0,
+        0,
+        0
+      ],
+      "sldprt": "C:\\Users\\PC\\.gemini\\antigravity\\scratch\\ASEEL_Rear_Wing_Integration\\variant_swan_neck\\parts\\SN_05_Upper_CrossTie.SLDPRT",
+      "step": "C:\\Users\\PC\\.gemini\\antigravity\\scratch\\ASEEL_Rear_Wing_Integration\\variant_swan_neck\\exports\\parts_step\\SN_05_Upper_CrossTie.STEP"
+    },
+    "SN_06_Interm_Clevis": {
+      "name": "SN_06_Interm_Clevis",
+      "material": "S235JR",
+      "solid_bodies": 1,
+      "box_mm": [
+        -13.0,
+        9.75,
+        -17.0,
+        13.0,
+        48.0,
+        17.0
+      ],
+      "extents_mm": [
+        26.0,
+        38.25,
+        34.0
+      ],
+      "volume_cm3": 9.87,
+      "mass_g": 77.5,
+      "save_res": [
+        0,
+        0,
+        0
+      ],
+      "sldprt": "C:\\Users\\PC\\.gemini\\antigravity\\scratch\\ASEEL_Rear_Wing_Integration\\variant_swan_neck\\parts\\SN_06_Interm_Clevis.SLDPRT",
+      "step": "C:\\Users\\PC\\.gemini\\antigravity\\scratch\\ASEEL_Rear_Wing_Integration\\variant_swan_neck\\exports\\parts_step\\SN_06_Interm_Clevis.STEP"
+    }
+  }
+}
